@@ -26,7 +26,7 @@ A Next.js 14 admin dashboard built with **MUI**, **Zustand**, and **NextAuth**, 
 ### Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/wanderer00a1/ADMIN.git
 cd assignment
 npm install
 ```
